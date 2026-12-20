@@ -2,6 +2,8 @@
 
 A browser-based CSV analytics workspace for uploading, inspecting, cleaning, analysing, visualising, filtering, and exporting datasets without writing code, SQL queries, or spreadsheet formulas.
 
+Live Web App (Cloudflare Workers): https://instant-csv-insight-dashboard.suamndev1155.workers.dev
+
 The application is designed as a client-side dashboard. CSV data is processed in the browser wherever practical and is not sent to external services for core functionality.
 
 ## Table of Contents
