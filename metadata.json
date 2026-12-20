@@ -1,0 +1,6 @@
+{
+  "name": "Instant CSV Insight Dashboard",
+  "description": "Browser-based CSV analytics workspace for automatic data-quality detection, reversible cleaning, summary statistics, interactive charts, and instant exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
